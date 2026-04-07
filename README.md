@@ -1,39 +1,64 @@
-# MCES
+这是一个为你量身定制的 `README.md`，结合了你代码里的所有功能（背包、好图分享、网页地图、实时状态、聊天对线、后台管理等），并且使用了自然、活泼的二次元ACG文风，去掉了AI那种死板的播音腔。
 
-#### 介绍
-{**以下是 Gitee 平台说明，您可以替换此简介**
-Gitee 是 OSCHINA 推出的基于 Git 的代码托管平台（同时支持 SVN）。专为开发者提供稳定、高效、安全的云端软件开发协作平台
-无论是个人、团队、或是企业，都能够用 Gitee 实现代码托管、项目管理、协作开发。企业项目请看 [https://gitee.com/enterprises](https://gitee.com/enterprises)}
+你可以直接复制到你的 GitHub/Gitee 或者项目库里食用 (≧∇≦)ﾉ！
 
-#### 软件架构
-软件架构说明
+***
 
+# 🌟 MCES - 亚の领域 (Minecraft 生态客户端)
 
-#### 安装教程
+> **Ciallo～(∠・ω< )⌒★！** 欢迎来到 **亚の领域** 的专属手机客户端！
+> 这是一个用 Kotlin + Jetpack Compose 打造的 Minecraft 服务器全能伴侣 APP。无论你是在被窝里还是在外面摸鱼，都能随时随地掌握服务器的最新动向！
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+## 🎈 这是个啥？
 
-#### 使用说明
+**MCES (Minecraft Ecological System)** 是一个为我们的 MC 服务器量身定制的手机端应用。
+通过它，你可以直接在手机上查看自己的游戏背包、欣赏（或者疯狂存图）大佬们上传的建筑风景，甚至可以直接在手机上和游戏里的玩家实时对线（划掉）交流！
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+## ✨ 核心功能大赏
 
-#### 参与贡献
+* 🎒 **跨次元背包 (Inventory)**
+    * 随时随地查看你的游戏背包。钻石还有多少？绿宝石存了几个？一目了然！自带高清原版贴图，甚至还能看懂被铁砧改过名字的神仙道具。
+* 🖼️ **好图？坏图！(Image Hub)**
+    * 游戏里的绝美风景、光影截图，或者沙雕瞬间？全都可以传到这里！支持标签分类、按上传者搜索，遇到喜欢的还能直接“右键保存”下载到手机相册 (`DCIM/MCES_Gallery`)。
+* 🗺️ **上帝视角 (Web Map)**
+    * 内置 3D 网页地图（Dynmap/BlueMap 完美适配），开着硬件加速丝滑拖拽，谁家在偷偷建大别墅我全看在眼里 (oﾟvﾟ)ノ！
+* 💬 **跨服传音 (Chat System)**
+    * **全服公屏：** 手机端和游戏内聊天互通，出门在外也能水群！
+    * **私密单聊：** 看到列表里的玩家，戳一下直接发起私聊。
+    * *自带后台保活服务，妈妈再也不用担心我漏掉小伙伴的消息啦~*
+* 📊 **服务器生命体征 (Status & Ranking)**
+    * 在线人数、宿主机 CPU/内存 占用、实时本地 Ping 值一秒刷新。
+    * 还有残酷的 **肝帝排行榜 (Top 10)**，看看谁是服务器里最强的修仙大能！
+* 🎨 **极致个性化 (Personalize)**
+    * 自动抓取你的 Minecraft 正版皮肤头像（Minotar API）。
+    * 支持自定义 APP 背景图、透明度调节、深色/浅色模式无缝切换。你的客户端，你做主！
+## 📖 萌新食用指南
 
-1.  Fork 本仓库
-2.  新建 Feat_xxx 分支
-3.  提交代码
-4.  新建 Pull Request
+### 1. 账号注册与绑定
+为了保证数据的安全性，本 APP **不支持**直接在手机上注册。
+请登录我们的 Minecraft 服务器，在游戏内输入以下指令进行账号绑定：
+```text
+/bind <你的密码>
+```
+*注意：登录 APP 的用户名就是你的**游戏内玩家 ID**哦！*
 
+### 2. 下载与更新
+APP 内置了热更新机制，只要小亚（开发者）发了新版本，打开 APP 就会自动弹出更新提示，点击即可一键无痛升级，包含超贴心的后台进度条 qwq。
 
-#### 特技
+## 🛠️ 魔法阵基盘 (Tech Stack)
 
-1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
-2.  Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
-3.  你可以 [https://gitee.com/explore](https://gitee.com/explore) 这个地址来了解 Gitee 上的优秀开源项目
-4.  [GVP](https://gitee.com/gvp) 全称是 Gitee 最有价值开源项目，是综合评定出的优秀开源项目
-5.  Gitee 官方提供的使用手册 [https://gitee.com/help](https://gitee.com/help)
-6.  Gitee 封面人物是一档用来展示 Gitee 会员风采的栏目 [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
+本项目使用纯纯的现代化 Android 技术栈手搓而成：
+* **UI 框架:** Jetpack Compose (Material 3)
+* **语言:** 纯血 Kotlin
+* **网络通信:** OkHttp3 + Gson 
+* **图片加载:** Coil (带内存缓存与淡入淡出动画)
+* **架构亮点:** 协程 (Coroutines) 异步处理、独立 Service 后台轮询保活、原生 WebView 硬件加速融合。
+
+## 📞 呼叫台 (Contact)
+
+如果在游玩（或者使用 APP）的过程中遇到了不可名状的 Bug，或者有什么好玩的建议，欢迎通过以下方式呼叫开发者（也就是小亚我啦）：
+* 🐧 **QQ 企鹅:** 2408951150
+* 📧 **邮箱投递:** 2408951150@qq.com
+
+---
+*Copyright © 2026 小亚. All rights reserved. 愿你的肝脏与钻石同在 💎*
